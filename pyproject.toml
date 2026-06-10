@@ -1,0 +1,18 @@
+[project]
+name = "image-processor"
+version = "0.1.0"
+description = "Sistema de Processamento Digital de Imagens"
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python",
+    "numpy",
+    "pillow",
+    "pyside6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
