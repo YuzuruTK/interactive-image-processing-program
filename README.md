@@ -51,7 +51,7 @@ Exporta a imagem processada em PNG, JPEG ou BMP.
 
 ```
 image-processor/
-├── assets/          # 4 imagens pré-definidas
+├── assets/          # Pasta de Imagens
 ├── src/
 │   ├── main.py
 │   ├── ui/          # Interface gráfica (PySide6)
